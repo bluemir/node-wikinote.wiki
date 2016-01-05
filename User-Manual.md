@@ -18,19 +18,19 @@ default.yaml은  wikinote의 기본 설정 값이자 예시입니다.
 ##Wikinote의 기능 둘러보기
 
 ###Read/Write
-
+![Edit Page](https://github.com/bluemir/wikinote/wiki/images/EditPage.png)
 ###Delete
-
+![Delete Page](https://github.com/bluemir/wikinote/wiki/images/DeletePage.png)
 ###File Upload
 
 ###Move(Rename)
 
 ###History
-
+![History Page](https://github.com/bluemir/wikinote/wiki/images/History.png)
 ###BackLinks
-
+![BackLinks Page](https://github.com/bluemir/wikinote/wiki/images/BackLinks.png)
 ###Search
-
+![Search Page](https://github.com/bluemir/wikinote/wiki/images/Search.png)
 ##Plugins
 
 ###Default Plugin
